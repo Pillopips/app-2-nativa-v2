@@ -23,7 +23,7 @@ targets:
     info:
       path: Sources/Info.plist
       properties:
-        CFBundleDisplayName: Editor de fotos
+        CFBundleDisplayName: Editor de fotos pruebas
         UILaunchScreen: {}
         UIRequiresFullScreen: true
         UIStatusBarStyle: UIStatusBarStyleLightContent
@@ -43,6 +43,6 @@ targets:
         UIFileSharingEnabled: true
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.pillopips.editorfotos
+        PRODUCT_BUNDLE_IDENTIFIER: com.pillopips.editorfotos.dev
         CODE_SIGNING_ALLOWED: NO
         ENABLE_PREVIEWS: NO
