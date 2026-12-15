@@ -2,7 +2,7 @@ name: iOS (ipa sin firmar)
 
 on:
   push:
-    branches: [main]
+    branches: [main, work/hdr-validation]
   workflow_dispatch:
 
 jobs:
@@ -50,6 +50,7 @@ jobs:
           if-no-files-found: ignore
 
       - name: Publicar el .ipa en Releases (descarga directa)
+        if: github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
