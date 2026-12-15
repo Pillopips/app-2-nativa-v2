@@ -5,7 +5,7 @@ import Foundation
 enum UpdateResult { case new, same, failed }
 
 final class WebUpdater {
-    static let base = "https://raw.githubusercontent.com/Pillopips/app-2-nativa/main/web/"
+    static let base = "https://raw.githubusercontent.com/Pillopips/app-2-nativa-v2/main/web/"
     static let htmlName = "editor-fotos-hdr.html"
     static let bridgeName = "native-bridge.js"
     static let tag = "<script src=\"native-bridge.js\"></script>"
